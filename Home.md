@@ -4,7 +4,7 @@ Welcome to the estagio-RB wiki!
 
 IMPORTANTE: Esse número pode ser informado através de qualquer entrada de sua preferência ou pode ser previamente definido no código;
 
-def pertence_fibonacci(num):
+`def pertence_fibonacci(num):`
 
     `a, b = 0, 1  # Início da sequência de Fibonacci`
     `if num == 0 or num == 1:  # Caso especial, 0 e 1 pertencem sempre`
